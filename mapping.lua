@@ -140,6 +140,10 @@ return {
 			["christmas"] = "ChristmasDandy",
 			["easter"] = "EasterDandy",
 		},
+		dessa = {
+		},
+		dioda = {
+		},
 		dyle = {
 			["christmas"] = "HolidayDyle",
 			["easter"] = "EasterDyle",
