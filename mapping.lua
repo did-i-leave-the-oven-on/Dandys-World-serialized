@@ -12,6 +12,8 @@ return {
 		connie = "Connie",
 		cosmo = "Cosmo",
 		dandy = "Dandy",
+		dessa = "Dessa",
+		dioda = "Dioda",
 		dyle = "Dyle",
 		eclipse = "Eclipse",
 		eggson = "Eggson",
@@ -40,7 +42,8 @@ return {
 		tisha = "Tisha",
 		toodles = "Toodles",
 		vee = "Vee",
-		yatta = "Yatta"
+		yatta = "Yatta",
+		waxwell = "Waxwell",
 	},
 
 	toonskins = {
@@ -53,7 +56,6 @@ return {
 			["vintage"] = "VintageAstro",
 			["soothing pollen"] = "SoothingPollen",
 		},
-
 		bassie = {
 			["belle basket"] = "BelleBasket",
 			["vintage"] = "VintageBassie",
@@ -62,7 +64,6 @@ return {
 			["golden basket"] = "GoldenBasket",
 			["egg hunting"] = "EggHunting",
 		},
-
 		blot = {
 			["cozy pink"] = "CozyPink",
 			["penguin"] = "PenguinBlott",
@@ -71,7 +72,6 @@ return {
 			["vintage"] = "VintageBlott",
 			["fancy frosting"] = "FancyFrosting",
 		},
-
 		bobette = {
 			["eve sleeper"] = "EveSleeper",
 			["golden bauble"] = "GoldenBauble",
@@ -80,7 +80,6 @@ return {
 			["snowtime"] = "SnowtimeBobette",
 			["vintage"] = "VintageBobette",
 		},
-
 		boxten = {
 			["cloudy dreams"] = "CloudyDream",
 			["creepy chord"] = "CreepyChord",
@@ -89,14 +88,12 @@ return {
 			["vintage"] = "VintageBoxten",
 			["winged chords"] = "WingedChords",
 		},
-
 		brightney = {
 			["antique shade"] = "AntiqueShade",
 			["vintage"] = "VintageBrightney",
 			["cozy lighting"] = "CozyLighting",
 			["bright dawn"] = "BrightDawn",
 		},
-
 		brusha = {
 			["autumn palette"] = "AutumnPalette",
 			["figure painter"] = "FigurePainter",
@@ -105,7 +102,6 @@ return {
 			["vintage"] = "VintageBrusha",
 			["eggcelent decorator"] = "EggcelentDecorator",
 		},
-
 		coal = {
 			["golden dust"] = "GoldenDust",
 			["pretty"] = "PresentCoal",
@@ -113,7 +109,6 @@ return {
 			["snowy rescue"] = "SnowyRescue",
 			["vintage"] = "VintageCoal",
 		},
-
 		cocoa = {
 			["spring outing"] = "SpringOuting",
 			["vintage"] = "VintageCocoa",
@@ -123,7 +118,6 @@ return {
 			["golden bunny"] = "GoldenBunny",
 			["share bear"] = "CareBear_Cosmo",
 		},
-
 		connie = {
 			["brisk breeze"] = "BriskBreeze",
 			["christmas past"] = "ChristmasPast",
@@ -133,7 +127,6 @@ return {
 			["vintage"] = "VintageConnie",
 			["dawn clouds"] = "DawnClouds",
 		},
-
 		cosmo = {
 			["caramel drizzle"] = "CosmoBaker",
 			["berry"] = "CosmoBerry",
@@ -143,24 +136,20 @@ return {
 			["vintage"] = "VintageCosmo",
 			["carrot cake"] = "CarrotCake",
 		},
-
 		dandy = {
 			["christmas"] = "ChristmasDandy",
 			["easter"] = "EasterDandy",
 		},
-
 		dyle = {
 			["christmas"] = "HolidayDyle",
 			["easter"] = "EasterDyle",
 		},
-
 		eclipse = {
 			["full moon"] = "FullMoon",
 			["little red"] = "LittleRed",
 			["lone wolf"] = "LoneWolf",
 			["vintage"] = "VintageEclipse",
 		},
-
 		eggson = {
 			["painted patterns"] = "PaintedPatterns",
 			["vintage"] = "VintageEggson",
@@ -168,7 +157,6 @@ return {
 			["springtime"] = "SpringtimeEggson",
 			["golden egg"] = "GoldenEgg",
 		},
-
 		finn = {
 			["prismatic pal"] = "FishFinn",
 			["ice fisher"] = "IceFisher",
@@ -179,7 +167,6 @@ return {
 			["golden fishbowl"] = "GoldenFishbowl",
 			["swimmy finn"] = "SwimmyFinn",
 		},
-
 		flutter = {
 			["frosty fluff"] = "FrostyFluff",
 			["vintage"] = "VintageFlutter",
@@ -187,7 +174,6 @@ return {
 			["springtime"] = "SpringtimeFlutter",
 			["rosy maple moth"] = "RosyMapleMoth",
 		},
-
 		flyte = {
 			["spring sky"] = "SpringSky",
 			["vintage"] = "VintageFlyte",
@@ -195,14 +181,12 @@ return {
 			["luna moth"] = "LunaMoth",
 			["springtime"] = "SpringtimeFlyte",
 		},
-
 		gigi = {
 			["rainy day"] = "RainyDay",
 			["snowball fight"] = "SnowballFight",
 			["vintage"] = "VintageGigi",
 			["wish bear"] = "CareBear_Gigi",
 		},
-
 		ginger = {
 			["minty pine"] = "GingerMinty",
 			["golden cookie"] = "GoldenCookie",
@@ -211,7 +195,6 @@ return {
 			["sugar cookie"] = "SugarCookie",
 			["vintage"] = "VintageGinger",
 		},
-
 		glisten = {
 			["crimson imp"] = "CrimsonImp",
 			["sparkling snow"] = "SparklingSnow",
@@ -220,7 +203,6 @@ return {
 			["wrapped chic"] = "WrappedChic",
 			["perfect petals"] = "PerfectPetals",
 		},
-
 		goob = {
 			["party hat"] = "PartyHat",
 			["special spaghetti"] = "SpecialSpaghetti",
@@ -228,7 +210,6 @@ return {
 			["neapolitan"] = "Neapolitan",
 			["garden blossoms"] = "GardenBlossoms",
 		},
-
 		gourdy = {
 			["crinkling leaves"] = "CrinklingLeaves",
 			["fresh fall"] = "FreshFall",
@@ -236,7 +217,6 @@ return {
 			["midnight sleeper"] = "MidnightSleeper",
 			["vintage"] = "VintageGourdy",
 		},
-
 		looey = {
 			["creepy clown"] = "CreepyClown",
 			["dapperly festive"] = "DapperlyFestive",
@@ -247,7 +227,6 @@ return {
 			["funny bunny"] = "FunnyBunny",
 			["pastel patterns"] = "PastelPatterns",
 		},
-
 		pebble = {
 			["startime"] = "DreamPebble",
 			["extra cheese"] = "ExtraCheese",
@@ -258,7 +237,6 @@ return {
 			["vintage"] = "VintagePebble",
 			["bunny wabbit"] = "BunnyWabbit",
 		},
-
 		poppy = {
 			["sapphire dots"] = "BluePoppy",
 			["bowful beauty"] = "BowfulBeauty",
@@ -268,7 +246,6 @@ return {
 			["vintage"] = "VintagePoppy",
 			["floral suds"] = "FloralSuds",
 		},
-
 		["razzle & dazzle"] = {
 			["seafoam"] = "AquaRaz",
 			["cozy christmas"] = "CozyChristmas",
@@ -279,13 +256,11 @@ return {
 			["vintage"] = "VintageRazzleDazzle",
 			["spring formal"] = "SpringFormal",
 		},
-
 		ribecca = {
 			["haunted topic"] = "HauntedTopic",
 			["skelekitty/reworked"] = "SkeleKitty",
 			["vintage"] = "VintageRibecca",
 		},
-
 		rodger = {
 			["ebony detective"] = "AceDetective",
 			["alpha sleeper"] = "AlphaWolf",
@@ -295,7 +270,6 @@ return {
 			["research mobile"] = "ResearchMobile",
 			["violet debonair"] = "VioletDebonair",
 		},
-
 		rudie = {
 			["golden"] = "GoldenAntlers",
 			["holly jolly"] = "HollyJolly",
@@ -303,7 +277,6 @@ return {
 			["snowtime"] = "SnowtimeRudie",
 			["vintage"] = "VintageRudie",
 		},
-
 		scraps = {
 			["cutesy calico/reworked"] = "CutesyCalico",
 			["pastel paper"] = "PastelPaper",
@@ -311,7 +284,6 @@ return {
 			["rainbow sherbert"] = "RainbowSherbet",
 			["garden boquet"] = "GardenBouquet",
 		},
-
 		shelly = {
 			["cheer carebear"] = "CareBear_Shelly",
 			["dream shelly"] = "DreamShelly",
@@ -322,7 +294,6 @@ return {
 			["violet caster"] = "VioletCaster",
 			["painted eggshells"] = "PaintedEggshells",
 		},
-
 		shrimpo = {
 			["bundled up"] = "BundledUp",
 			["grumpy carebear"] = "CareBear_Shrimpo",
@@ -332,13 +303,11 @@ return {
 			["vintage"] = "VintageShrimpo",
 			["wilted daisies"] = "WiltedDaisies",
 		},
-
 		soulvester = {
 			["gourd guard"] = "GourdGuard",
 			["haunted flame"] = "HauntedFlame",
 			["vintage"] = "VintageSoulvester",
 		},
-
 		sprout = {
 			["salted caramel"] = "BakerSprout",
 			["berry beast"] = "BerryBeast",
@@ -349,26 +318,22 @@ return {
 			["tasty carrot"] = "TastyCarrot",
 			["tenderheart bear"] = "CareBear_Sprout",
 		},
-
 		squirm = {
 			["vintage"] = "VintageSquirm",
 			["spring quilt"] = "SpringQuilt",
 		},
-
 		teagan = {
 			["purple elegance"] = "FancyDress",
 			["shining wreath"] = "ShiningWreath",
 			["vintage"] = "VintageTeagan",
 			["pastel porcelain"] = "PastelPorcelain",
 		},
-
 		tisha = {
 			["lavender maid"] = "MaidTisha",
 			["vintage"] = "VintageTisha",
 			["winter mint"] = "WinterMint",
 			["spring cleaning"] = "SpringCleaning",
 		},
-
 		toodles = {
 			["candy critter"] = "CandyCritter",
 			["dog plush onesie"] = "DogPlushOnesie",
@@ -377,7 +342,6 @@ return {
 			["little helper"] = "LittleHelper",
 			["vintage"] = "VintageToodles",
 		},
-
 		vee = {
 			["startime"] = "DreamVee",
 			["holiday special"] = "HolidaySpecial",
@@ -387,7 +351,6 @@ return {
 			["zapped creation"] = "ZappedCreation",
 			["veester bunny"] = "VeesterBunny",
 		},
-
 		yatta = {
 			["colorful april/reworked"] = "April1",
 			["blossom buddy"] = "BlossomBuddy",
@@ -397,6 +360,11 @@ return {
 			["showtime"] = "ShowtimeYatta",
 			["vintage"] = "VintageYatta",
 			["crinkled confetti"] = "CrinkledConfetti",
+		},
+		waxwell = {
+			["toxic experiment"] = "ToxicExperiment",
+			["villainous casual"] = "VillainousCasual",
+			["vintage"] = "VintageWaxwell",
 		},
 	}
 }
