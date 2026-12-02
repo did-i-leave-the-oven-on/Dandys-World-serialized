@@ -1,4 +1,4 @@
-local humanoidRootPart, rootPart, weldConstraint, armTv3, armTv7, ikcontrol, diodaLegs, diodaLegsMotor6d, torso, torsoMotor6d, diodaArms, diodaArmsMotor6d, head, headMotor6d, hinge, hingeMotor6d
+local humanoidRootPart, rootPart, weldConstraint, armTv3, armTv7, diodaLegs, diodaLegsMotor6d, torso, torsoMotor6d, diodaArms, diodaArmsMotor6d, head, headMotor6d, hinge, hingeMotor6d
 
 local dioda = Instance.new("Model")
 dioda:AddTag("Blinker")
@@ -603,13 +603,6 @@ do
 	end
 	config.Parent = dioda
 	local animationController = Instance.new("AnimationController")
-	do
-		ikcontrol = Instance.new("IKControl")
-		ikcontrol.Weight = 0
-		ikcontrol.Parent = animationController
-		local animator = Instance.new("Animator")
-		animator.Parent = animationController
-	end
 	animationController.Parent = dioda
 	diodaLegs = game:GetService("InsertService"):CreateMeshPartAsync("rbxassetid://86565802754834", Enum.CollisionFidelity.Default, Enum.RenderFidelity.Automatic)
 	diodaLegs:SetAttribute("EclipseTrackId", "22265ff4-8fde-45c3-87e9-bbd7997a1af0")
@@ -820,8 +813,6 @@ end
 dioda.PrimaryPart = humanoidRootPart
 weldConstraint.Part1 = rootPart
 weldConstraint.Part0 = humanoidRootPart
-ikcontrol.ChainRoot = armTv3
-ikcontrol.EndEffector = armTv7
 diodaLegsMotor6d.Part0 = rootPart
 diodaLegsMotor6d.Part1 = diodaLegs
 torsoMotor6d.Part0 = rootPart
