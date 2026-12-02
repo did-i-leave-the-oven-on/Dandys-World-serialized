@@ -602,8 +602,6 @@ do
 		moduleName.Parent = config
 	end
 	config.Parent = dioda
-	local animationController = Instance.new("AnimationController")
-	animationController.Parent = dioda
 	diodaLegs = game:GetService("InsertService"):CreateMeshPartAsync("rbxassetid://86565802754834", Enum.CollisionFidelity.Default, Enum.RenderFidelity.Automatic)
 	diodaLegs:SetAttribute("EclipseTrackId", "22265ff4-8fde-45c3-87e9-bbd7997a1af0")
 	diodaLegs:SetAttribute("MiniAprilSpoofedFrom_MeshId", "122822522060138")
